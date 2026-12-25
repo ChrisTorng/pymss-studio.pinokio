@@ -1,5 +1,9 @@
 # Pymss Studio — Pinokio launcher (unofficial)
 
+![Project preview](docs/project-preview.webp)
+
+Upstream Pymss Studio sample workspace ([source image](https://github.com/pymss-project/pymss-studio/blob/main/images/screenshots/separate/batch/en-light.webp), AGPL-3.0); shown here to illustrate the application launched by this installer.
+
 Unofficial Pinokio installer for [Pymss Studio](https://github.com/pymss-project/pymss-studio).
 
 ## Supported platforms
